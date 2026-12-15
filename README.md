@@ -1,160 +1,51 @@
 # Brazilian Environmental Impact Tracker
 
-## Project overview
+**Monitoramento do impacto ambiental no Brasil**
 
-Environmental indicators and pollution in Brazilian metropolitan areas.
+Roberto Cunha · Data Science & Applied Research
 
-## Research or development question
+[English](#english) · [Português](#português) · [Portfolio / Portfólio](https://github.com/rhccarmo21)
+
+---
+
+## English
+
+> **Project status:** Documented scope · implementation and reproduction pending verification.
+
+### Research or development question
 
 Where and when are environmental burdens concentrated?
 
-## Objectives and proposed methodology
+### Proposed analytical approach
 
 Integrate monitoring series and spatial boundaries; evaluate temporal coverage and exposure proxies.
 
-## Data and evidence
+### Evidence and reproducibility
 
-Source versions, access conditions, variable definitions and provenance must be recorded before analytical claims are made.
+Before reporting findings, document the exact data sources, versions, definitions, access conditions and transformations. Confirm the actual repository contents, dependencies and execution commands against the selected revision; record validation results and limitations. This README does not certify implementation, execution or scientific results.
 
-## Repository structure
+### Authorship and reuse
 
-The local laboratory baseline reserves `data/`, `src/`, `notebooks/`, `scripts/`, `tests/`, `docs/` and `reports/`. Existing project-specific directories may coexist. Empty directories may not appear in Git.
-
-## Reproducibility and limitations
-
-Execution instructions, dependencies, data availability and validation results require confirmation against the selected code revision. No new results or verified execution are claimed by this documentation update.
-
-## Project status
-
-Documented project scope — implementation and reproducibility not independently verified in this editorial pass.
-
-## Licensing
-
-Consult the applicable repository license and third-party data terms; this README grants no additional rights.
+Documentation refined with AI assistance for Roberto Cunha's portfolio. Consult the applicable repository license and third-party terms; this document grants no additional rights. Earlier documentation is preserved in the Git history. Historical claims and commands have not been independently verified.
 
 ---
 
-## Historical project documentation
+## Português
 
-The following material reproduces the previously published README in its original language. It records historical project descriptions, methods, reported results and execution instructions, not a new validation. Where it conflicts with the current overview, the discrepancy remains open for project-level review. Historical claims, links, commands and dependencies have not been independently verified.
+> **Situação do projeto:** Escopo documentado · implementação e reprodução pendentes de verificação.
 
-# **BR Environmental Impact Tracker**  
-**Rastreamento de indicadores ambientais e poluição em grandes cidades brasileiras**  
+### Pergunta de pesquisa ou desenvolvimento
 
----
+Onde e quando se concentram os impactos ambientais nas metrópoles?
 
-## 🌱 **Visão Geral**  
-Este projeto monitora, analisa e prevê impactos ambientais em metrópoles brasileiras, integrando dados de:  
+### Abordagem analítica proposta
 
-- **Qualidade do ar** (MP2.5, ozônio, NO₂)  
-- **Água** (poluição de rios, abastecimento)  
-- **Áreas verdes** (desmatamento urbano, cobertura vegetal)  
-- **Emissões de CO₂** (fontes móveis e industriais)  
-- **Resíduos sólidos** (aterros, reciclagem)  
+Integrar séries de monitoramento e limites espaciais; avaliar cobertura temporal e indicadores indiretos de exposição.
 
-**Objetivos**:  
-- Identificar áreas críticas de degradação ambiental  
-- Correlacionar poluição com saúde pública  
-- Gerar alertas e relatórios para políticas públicas  
+### Evidências e reprodutibilidade
 
----
+Antes de apresentar resultados, documentar as fontes exatas, versões, definições, condições de acesso e transformações dos dados. Confirmar o conteúdo efetivo do repositório, as dependências e os comandos de execução na revisão selecionada; registrar resultados de validação e limitações. Este README não certifica implementação, execução ou resultados científicos.
 
-## 📊 **Fontes de Dados**  
-| Categoria            | Fontes Oficiais                                                                 |
-|----------------------|--------------------------------------------------------------------------------|
-| **Qualidade do Ar**  | [CETESB](https://cetesb.sp.gov.br/ar/), [INPE Queimadas](http://queimadas.dgi.inpe.br/) |
-| **Água**            | [ANA](https://www.ana.gov.br/), [Sistema Nacional de Informações sobre Saneamento (SNIS)](http://www.snis.gov.br/) |
-| **Clima/Emissões**  | [SEEG (Observatório do Clima)](https://seeg.eco.br/), [IBGE Indicadores Ambientais](https://www.ibge.gov.br/estatisticas/multidominio/meio-ambiente.html) |
-| **Áreas Verdes**    | [MapBiomas](https://mapbiomas.org/), [Sistema de Informações Florestais (SFB)](https://www.gov.br/sfb/pt-br) |
+### Autoria e reutilização
 
----
-
-## 🛠️ **Tecnologias**  
-- **Python** (Pandas, Dask para grandes datasets)  
-- **R** (Análises estatísticas avançadas)  
-- **Google Earth Engine** (processamento de imagens de satélite)  
-- **PostgreSQL/PostGIS** (armazenamento geoespacial)  
-- **Dash/Leaflet** (visualizações interativas)  
-- **Scikit-learn/TensorFlow** (modelos preditivos de poluição)  
-
----
-
-## 📂 **Estrutura do Projeto**  
-```bash
-br-environmental-impact-tracker/  
-├── data/  
-│   ├── raw/                 # Dados brutos (CSV, GeoJSON, imagens de satélite)  
-│   ├── processed/           # Dados tratados e agregados  
-│   └── outputs/             # Relatórios automatizados (PDF, HTML)  
-├── notebooks/               # Análises exploratórias (Jupyter/RMarkdown)  
-├── scripts/  
-│   ├── data_processing/     # ETL e limpeza de dados  
-│   ├── modeling/            # Modelos de previsão de qualidade do ar  
-│   └── visualization/       # Mapas dinâmicos (Folium, Plotly)  
-├── app/                     # Dashboard (Streamlit)  
-│   ├── assets/              # Ícones, CSS  
-│   └── pages/               # Abas do dashboard  
-├── docs/                    # Metodologia e referências  
-└── .github/                 # CI/CD e templates de issues  
-```
-
----
-
-## 🚀 **Como Executar**  
-### **Via Docker (Recomendado)**  
-```bash
-docker-compose up --build  # Inclui PostgreSQL+PostGIS e JupyterLab
-```
-
-### **Localmente**  
-1. Instale as dependências:  
-   ```bash
-   pip install -r requirements.txt
-   ```  
-2. Processe dados de exemplo:  
-   ```bash
-   python scripts/data_processing/etl_cetesb.py
-   ```  
-3. Execute o dashboard:  
-   ```bash
-   streamlit run app/main.py
-   ```  
-
----
-
-## 📉 **Indicadores-Chave**  
-| Métrica               | Exemplo de Visualização               |  
-|-----------------------|---------------------------------------|  
-| Índice de Qualidade do Ar (IQA) | Mapa de calor por bairro |  
-| Áreas de risco de inundação | Overlay com OpenStreetMap |  
-| Tendência de emissões (2010-2023) | Gráfico de séries temporais |  
-
----
-
-## 🌍 **Casos de Uso**  
-- **Prefeituras**: Identificar regiões prioritárias para arborização  
-- **Hospitais**: Correlacionar picos de poluição com internações por doenças respiratórias  
-- **Escolas**: Alertas de qualidade do ar para atividades ao ar livre  
-
----
-
-## 🤝 **Como Contribuir**  
-1. **Adicione novas cidades** (veja `docs/adding_cities.md`)  
-2. **Melhore modelos preditivos** (envie um PR para `scripts/modeling`)  
-3. **Traduza para outras linguas** (inglês/espanhol)  
-
----
-
-## 📜 **Licença**  
-Creative Commons Attribution 4.0 (CC-BY-4.0) - **[Detalhes](LICENSE)**  
-
----
-
-## ✉️ **Contato**  
-**Equipe de Análise Ambiental** - ambiente.br@exemplo.com  
-
-🔗 **Acesso ao Dashboard Online**: [https://seu-usuario.github.io/br-environmental-impact-tracker](https://seu-usuario.github.io/br-environmental-impact-tracker)  
-
----  
-
-**Dados abertos para cidades mais sustentáveis!** ♻️🏙️
+Documentação aperfeiçoada com assistência de IA para o portfólio de Roberto Cunha. Consultar a licença aplicável ao repositório e os termos de terceiros; este documento não concede direitos adicionais. A documentação anterior permanece no histórico do Git. Alegações e comandos históricos não foram verificados de forma independente.
